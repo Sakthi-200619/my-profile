@@ -1,0 +1,4 @@
+name: Sakthi
+Age: 19
+Place: Chennai
+Gender: F
